@@ -1,0 +1,28 @@
+# Environment & kredensial sensitif
+.env
+.env.*
+!.env.example
+
+# Seeder web lokal (rawan disalahgunakan jika ikut ter-deploy)
+setup.php
+
+# Log & file sementara
+*.log
+error_log
+tmp/
+
+# Dokumen tugas, laporan, dan arsip lokal
+*.pdf
+*.docx
+*.pptx
+*.zip
+
+# Konfigurasi editor & metadata OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependensi (antisipasi jika menggunakan Composer)
+vendor/

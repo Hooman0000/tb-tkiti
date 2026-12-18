@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+.env.*
+docker-compose.yml
+Dockerfile
+database.sql
+setup.php
+README.md
+*.pdf
+*.docx
+*.pptx
+*.zip
+.vscode
+.idea

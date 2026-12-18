@@ -1,0 +1,181 @@
+:root {
+    --bg-canvas: #f5f4ef;
+    --bg-surface: #ffffff;
+    --ink-primary: #14171a;
+    --ink-muted: #5b636a;
+    --border-strong: #14171a;
+    --border-soft: #d6d3cb;
+    --accent-teal: #0f766e;
+    --accent-rust: #c2410c;
+    --accent-amber: #b45309;
+    --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'Consolas', 'Courier New', monospace;
+}
+
+body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    background-image: radial-gradient(#d6d3cb 0.75px, transparent 0.75px);
+    background-size: 20px 20px;
+}
+
+/* Top Navigation Bar (Pengganti Sidebar Klise) */
+.lab-topbar {
+    background-color: var(--bg-surface);
+    border-bottom: 2px solid var(--border-strong);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.lab-brand {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-primary);
+    text-decoration: none;
+    border-right: 1px solid var(--border-soft);
+    padding-right: 1.25rem;
+}
+
+.lab-nav-link {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink-muted);
+    text-decoration: none;
+    padding: 0.9rem 1rem;
+    border-bottom: 3px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
+}
+
+.lab-nav-link:hover {
+    color: var(--ink-primary);
+}
+
+.lab-nav-link.active {
+    color: var(--accent-teal);
+    border-bottom-color: var(--accent-teal);
+}
+
+/* Override Kartu, Form, Tombol, dan Tabel agar Tajam & Khas */
+.card {
+    background-color: var(--bg-surface);
+    border: 1.5px solid var(--border-strong) !important;
+    border-radius: 0 !important;
+    box-shadow: 4px 4px 0px #14171a !important;
+}
+
+.card-header {
+    background-color: #efede6 !important;
+    border-bottom: 1.5px solid var(--border-strong) !important;
+    border-radius: 0 !important;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.form-control, .form-select {
+    border: 1.5px solid var(--border-strong);
+    border-radius: 0 !important;
+    background-color: #ffffff;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--accent-teal);
+    box-shadow: 3px 3px 0px var(--accent-teal);
+}
+
+.btn {
+    border-radius: 0 !important;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    border: 1.5px solid var(--border-strong);
+}
+
+.btn-primary {
+    background-color: var(--accent-teal);
+    border-color: var(--border-strong);
+}
+.btn-primary:hover {
+    background-color: #0d5e58;
+    border-color: var(--border-strong);
+}
+
+.btn-success {
+    background-color: #15803d;
+    border-color: var(--border-strong);
+}
+
+.btn-danger {
+    background-color: var(--accent-rust);
+    border-color: var(--border-strong);
+}
+
+.btn-warning {
+    background-color: #f59e0b;
+    color: #14171a;
+    border-color: var(--border-strong);
+}
+
+.table thead th {
+    background-color: #efede6 !important;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1.5px solid var(--border-strong);
+}
+
+.table td {
+    border-color: var(--border-soft);
+    font-size: 0.92rem;
+}
+
+.badge {
+    border-radius: 0 !important;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    border: 1px solid var(--border-strong);
+}
+
+.alert {
+    border-radius: 0 !important;
+    border: 1.5px solid var(--border-strong);
+}
+
+/* Split-Screen Layout untuk Login & Register */
+.auth-wrapper {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+}
+
+.auth-hero {
+    background-color: #14171a;
+    color: #f5f4ef;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 2px solid var(--border-strong);
+}
+
+.auth-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+}
+
+@media (max-width: 768px) {
+    .auth-wrapper { grid-template-columns: 1fr; }
+    .auth-hero { padding: 2rem; border-right: none; border-bottom: 2px solid var(--border-strong); }
+    .lab-brand { border-right: none; padding-right: 0; }
+}
